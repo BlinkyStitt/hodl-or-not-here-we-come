@@ -41,4 +41,4 @@ select = ["E", "F", "I", "UP", "B"]
 include = ["hodl", "tests"]
 
 [tool.uv]
-exclude-newer = "7 days"
+exclude-newer = "3 days"
