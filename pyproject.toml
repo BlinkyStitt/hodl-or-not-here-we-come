@@ -12,7 +12,7 @@ dependencies = [
     "certifi>=2026.10.19",
     "web3==8.0.0",
     "eth-abi==6.0.0",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
 ]
 
 [project.scripts]
