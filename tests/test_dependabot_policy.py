@@ -163,6 +163,8 @@ def test_nested_action_age_and_advisory_are_required():
             actions=(root,),
             read=registry_for(old),
             action_files=lambda _repo, _sha: {
-                "action.yml": "runs: {using: composite, steps: [{uses: 'owner/nested@v2'}]}",
+                "action.yml": (
+                    "runs:\n  using: composite\n  steps:\n    - uses: owner/nested@v2\n"
+                ),
             },
         )

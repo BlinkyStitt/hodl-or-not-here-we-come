@@ -19,7 +19,12 @@ dependencies = [
 hodl = "hodl.cli:main"
 
 [dependency-groups]
-dev = ["pytest==9.2.0", "ruff==0.17.8", "ty==1.5.0"]
+dev = [
+    "pytest==9.2.0",
+    "ruamel-yaml==0.19.1",
+    "ruff==0.17.8",
+    "ty==1.5.0",
+]
 
 [tool.hatch.build.targets.wheel]
 packages = ["hodl"]
@@ -28,6 +33,7 @@ packages = ["hodl"]
 include = ["/hodl", "/tests", "/docs", "/README.md", "/.env.example", "/pyproject.toml", "/uv.lock"]
 
 [tool.pytest.ini_options]
+pythonpath = ["."]
 testpaths = ["tests"]
 markers = ["fork: requires HODL_RPC_URL and Anvil; executes only on a local fork"]
 

@@ -216,7 +216,7 @@ def check(repository: str, repo: dict, number: int, policy: dict, apply: bool) -
         raise ValueError("PR or default branch changed during the scan")
     required_tests(repository, repo, current, policy)
     print(
-        f"#{number} {head}: publication age, fresh OSV scan and required PR tests passed",
+        f"#{number} {head}: release age, fresh OSV and required tests passed",
         flush=True,
     )
     if not apply:
